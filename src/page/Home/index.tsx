@@ -4,6 +4,8 @@ import { ToastContainer, toast } from "react-toastify"
 import Countdown from 'react-countdown'
 import { providers, Contract } from "ethers"
 
+import "react-toastify/dist/ReactToastify.css"
+
 import MyButton from "../../component/Button"
 import { chainConfig, liquidContractAddress, passContractAddress } from '../../constants'
 import liquidAbi from '../../constants/abi/liquid.json'
@@ -12,7 +14,6 @@ import { RootState } from "../../redux/types"
 import { capitalize } from '../../utils/methods'
 
 import styles from "./index.module.scss"
-import "react-toastify/dist/ReactToastify.css"
 
 let readLiquidContract: Contract
 let readPassContract: Contract
