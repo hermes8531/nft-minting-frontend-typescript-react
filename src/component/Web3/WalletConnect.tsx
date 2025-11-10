@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react'
+
 import { useDetectOutsideClick } from '../../utils/hooks'
 
 import * as walletMetamask from "../../helpers/wallet-metamask"

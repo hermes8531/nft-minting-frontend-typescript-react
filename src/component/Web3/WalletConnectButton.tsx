@@ -11,6 +11,7 @@ import {
   chainConnect
 } from "../../redux/reducers/user"
 import { useDetectOutsideClick } from '../../utils/hooks'
+
 import styles from './index.module.scss'
 
 const WalletConnectButton = () => {
